@@ -41,6 +41,7 @@ void dfs(ll ver) {
         vis[ind] = 1;
         dfs(child);
     }
+    //add after exploring whole ver only so order is reversed we have to reverse once more to get the answer
     path.push_back(ver);
 }
 
